@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Lingua-EN-Inflect"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Lingua-EN-Inflect",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Lingua-EN-Inflect"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.905-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "44576d9272da2d700803e29f269270c45aedc22e70e8883b68d4d803acd37120"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6be8002de58291e60d96a34e1c56d1b3eef71b9040415a43d364f6ba4db1fc92"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Lingua-EN-Inflect@1.905-1",
+      "type": "library",
+      "version": "1.905-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "05c29ec3482e572313a60da2181b0b30c5db7cf01f8ae7616ad67e1b66263296"
+        }
+      ],
+      "name": "Lingua-EN-Inflect-1.905.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DC/DCONWAY/Lingua-EN-Inflect-1.905.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Lingua-EN-Inflect-1.905.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Lingua-EN-Inflect"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Lingua-EN-Inflect",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Lingua-EN-Inflect"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.905-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "44576d9272da2d700803e29f269270c45aedc22e70e8883b68d4d803acd37120"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6be8002de58291e60d96a34e1c56d1b3eef71b9040415a43d364f6ba4db1fc92"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Lingua-EN-Inflect@1.905-1",
+      "type": "library",
+      "version": "1.905-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

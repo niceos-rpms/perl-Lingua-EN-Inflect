@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-lingua-en-inflect:perl-lingua-en-inflect:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::More)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Carp)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Lingua-EN-Inflect@1.905-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6be8002de58291e60d96a34e1c56d1b3eef71b9040415a43d364f6ba4db1fc92",
+  "metadata_format": 2,
+  "package_dir": "perl-Lingua-EN-Inflect",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Lingua-EN-Inflect.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Lingua-EN-Inflect-1.905.tar.gz",
+        "gost12": "cca881cc83dcb5919a3e1ae86e8c91392fc60bdb54c23cb4b0ba6f67eb79d048",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Lingua-EN-Inflect-1.905.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DC/DCONWAY/Lingua-EN-Inflect-1.905.tar.gz",
+        "sha256": "05c29ec3482e572313a60da2181b0b30c5db7cf01f8ae7616ad67e1b66263296",
+        "size": 59715,
+        "token": "https://cpan.metacpan.org/authors/id/D/DC/DCONWAY/Lingua-EN-Inflect-1.905.tar.gz",
+        "wanted": "Lingua-EN-Inflect-1.905.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.905-1",
+    "gost12": "6295f5c07df0c84c8b964da2ec33bc55e66ba1e23f6022a52dc10d657bf41dd3",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Lingua-EN-Inflect",
+    "preprocessed_sha256": "25e9ba968eb718b0ae7deb8a076440551a22f9c994e095b56d24eb4444f10294",
+    "release": "1",
+    "sha256": "44576d9272da2d700803e29f269270c45aedc22e70e8883b68d4d803acd37120",
+    "summary": "Convert singular to plural, select \"a\" or \"an\"",
+    "url": "https://metacpan.org/release/Lingua-EN-Inflect",
+    "version": "1.905"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
